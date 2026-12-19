@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.1.31",
-  "notes": "学习设置 → 学习过程设置新增「视频检测报告」和「复制报告」。\n开启视频切换统计和陪学，在抖音全屏连续切换几次，再回到词间复制报告。报告显示是否收到滚动事件、滚动控件、页码和过滤原因，返回词间后仍能查看最近样本。报告保留在本机运行内存中，只复制到剪贴板供你查看或分享。",
-  "apkUrl": "https://chanyunyu418-netizen.github.io/cijian-updates/cijian-0.1.31.apk",
-  "sha256": "55811ec6fcb04bb3ed02e9ba86f8a56554ca5f89df12aec3f0577385c7adcd0f"
+  "versionCode": 34,
+  "versionName": "0.1.33",
+  "notes": "新增抖音滚动来源诊断，记录控件 ID、尺寸及上层容器。页面样本和滚动来源样本分别保留。\n视频检测报告新增「清空报告」。开启陪学和视频切换统计后，在抖音推荐页连续向上切换三条视频，再返回复制报告。\n包含 0.1.32 的抖音播放器页面采样。视频统计仍处于实验阶段。",
+  "apkUrl": "https://chanyunyu418-netizen.github.io/cijian-updates/cijian-0.1.33.apk",
+  "sha256": "d7334e7506445bb08af18ddadc1e965147a60a83a8d8b1b516caaa7aea2d6063"
 }
